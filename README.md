@@ -10,7 +10,7 @@
 
 I break web applications, build infrastructure, and study Aerospace Engineering at ITA because my stress tolerance is dangerously high.
 
-- 🛡️ **Offensive Security:** Top 6 in Brazil on TryHackMe.
+- 🛡️ **Offensive Security:** Top 5 in Brazil on TryHackMe.
 - 🔍 **Vulnerability Research:** Discovered and disclosed 2 Critical/High severity CVEs.
 - ⚙️ **Engineering:** Full-stack developer (TypeScript, Node.js, React, PostgreSQL) who actually knows what happens under the hood.
 
