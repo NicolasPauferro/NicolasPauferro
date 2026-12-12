@@ -4,58 +4,57 @@
   <img height="300" src="https://matematicacomoedson.com/urahara4.gif" />
 </div>
 
----
-
-## 🚀 The TL;DR
-
-I break web applications, build infrastructure, and study Aerospace Engineering at ITA because my stress tolerance is dangerously high.
-
-- 🛡️ **Offensive Security:** Top 5 in Brazil on TryHackMe.
-- 🔍 **Vulnerability Research:** Discovered and disclosed 2 Critical/High severity CVEs.
-- ⚙️ **Engineering:** Full-stack developer (TypeScript, Node.js, React, PostgreSQL) who actually knows what happens under the hood.
+<p align="center">
+  <em>I break code for fun, build infrastructure systems, and study Aerospace Engineering at ITA because my stress tolerance is dangerously high.</em>
+</p>
 
 ---
 
-## 🛡️ Cybersecurity & Exploitation
+### 🚀 The TL;DR
 
-I don't just solve isolated labs; I target real-world attack surfaces, application logic flaws, and broken architectures.
-
-* **CVEs Disclosed:** 2 Critical/High vulnerabilities found via white-box/black-box auditing.
-* **TryHackMe:** Active player, consistently ranked Top 6 in Brazil.
-* **Focus:** Web app exploitation, source code review, and writing custom tools when automation fails.
-
-👉 [Check my disclosed CVEs repository](https://github.com/NicolasPauferro/CVE)
+- 🛡️ **Offensive Security:** Top 5 in Brazil on TryHackMe & **DCPT** certified.
+- 🛰️ **Real-World Impact:** Disclosed critical vulnerabilities in **NASA's** infrastructure + **2 Critical/High CVEs**.
+- ⚙️ **Engineering:** Full-stack developer (`TypeScript`, `Node.js`, `React`, `PostgreSQL`) who actually knows what happens under the hood.
+- 🌍 **Availability:** Open to **remote** opportunities only.
 
 ---
 
-## ⚙️ Main Projects
+### 🛡️ Cybersecurity & Exploitation
 
-### 🕵️ [Lawliet Forensics](https://github.com/NicolasPauferro/lawliet-forensics)
-A custom file carver written to recover hidden files and data remnants directly from raw storage dumps.
+I don't just solve isolated labs, I target real-world attack surfaces, business logic flaws, and broken architectures.
 
-### 💀 [SupaRipper](https://github.com/NicolasPauferro/SupaRipper)
-A rogue Supabase data extractor written in pure Shell Script to abuse misconfigured database permissions.
-
-### 📱 [AndroidDraw](https://github.com/NicolasPauferro/AndroidDraw)
-A native-adapted Excalidraw fork optimized for Android devices and tablet stylus workflows.
-
-### 🛒 [Bangu Shopping CTF](https://github.com/NicolasPauferro/Bangu-Shopping-CTF)
-A vulnerable PHP application built back when I was first figuring out backend flaws. Perfect for practicing local exploitation.
+- **NASA VDP:** Identified and responsibly disclosed critical security vulnerabilities affecting `nasa.gov` assets.
+- **CVE Research:** Credited with **2 Critical/High severity CVEs** uncovered through white-box and black-box auditing 👉 [Check my CVEs repository](https://github.com/NicolasPauferro/CVE)
+- **Methodology:** Manual source code review, authentication/authorization bypasses, and writing custom offensive tooling whenever off-the-shelf automation falls short.
 
 ---
 
-## 📺 Side Quests
+### ⚙️ Selected Projects
 
-* **Matemática com o EDSON (40k+ Subs / 3M+ Views):** My main educational channel where I try to fix how people's brains process mathematics and analytical thinking.
-* **Nicolas Pauferro (5k+ Subs):** Where I do deep dives into pentesting, CTF breakdowns, and realistic security concepts.
+| Project | What it does |
+| :--- | :--- |
+| 🕵️ **[Lawliet Forensics](https://github.com/NicolasPauferro/lawliet-forensics)** | Custom file carver built to recover hidden files and data remnants directly from raw storage dumps. |
+| 💀 **[SupaRipper](https://github.com/NicolasPauferro/SupaRipper)** | Rogue Supabase data extractor written in pure Shell Script to audit and abuse misconfigured database permissions. |
+| 📱 **[AndroidDraw](https://github.com/NicolasPauferro/AndroidDraw)** | Native-adapted Excalidraw fork optimized for Android devices and tablet stylus workflows. |
+| 🛒 **[Bangu Shopping CTF](https://github.com/NicolasPauferro/Bangu-Shopping-CTF)** | Deliberately vulnerable PHP web app built for practicing local backend exploitation and source code analysis. |
 
 ---
 
-## 🌐 Connect
+### 📺 Side Quests
 
-- 🛡️ [TryHackMe](https://tryhackme.com/p/Edsonmatematico)
-- 💼 [LinkedIn](https://www.linkedin.com/in/nicolas-pauferro-b943a2282/)
-- 💻 [Main Channel](https://www.youtube.com/@matematicacomedson) | [Cybersec Channel](https://www.youtube.com/channel/UCTGaVCxVH0AhvnFZ1Z-C7JQ)
+- **EDSON da Matemática (`50k+ Subs` · `3M+ Views`):** My main educational channel where I help students sharpen how they approach mathematics, problem-solving, and critical thinking.
+- **Nicolas Pauferro (`5k+ Subs`):** Deep dives into penetration testing, CTF breakdowns, and realistic security concepts.
+
+---
+
+### 🌐 Connect
+
+<p align="left">
+  <a href="https://tryhackme.com/p/Edsonmatematico"><img src="https://img.shields.io/badge/TryHackMe-Top%205%20Brazil-212C42?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" /></a>
+  <a href="https://www.linkedin.com/in/nicolas-pauferro-b943a2282/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@matematicacomedson"><img src="https://img.shields.io/badge/YouTube-Main%20Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Main YouTube" /></a>
+  <a href="https://www.youtube.com/channel/UCTGaVCxVH0AhvnFZ1Z-C7JQ"><img src="https://img.shields.io/badge/YouTube-Cybersec-7C3AED?style=for-the-badge&logo=youtube&logoColor=white" alt="Cybersec YouTube" /></a>
+</p>
 
 ---
 
